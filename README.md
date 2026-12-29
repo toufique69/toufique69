@@ -8,7 +8,7 @@
 - 🔬 Researching **Trustworthy AI, Multi-Agent Systems and AI Agent Autonomy** in Software Engineering.
 - 🛠️ Working on **LLM evaluation, software traceability and human oversight of AI agents**.
 - 🤝 Open to research collaborations and industry projects in **Generative AI and Agentic AI**.
-- 💬 Ask me about **Python, LLMs, NLP, RAG, AI Agents and LLM Evaluation**.
+- 💬 Ask me about **Python, LLMs, RAG, AI Agents and LLM Evaluation**.
 - 📫 Reach me at [hasan.mdtoufique@gmail.com](mailto:hasan.mdtoufique@gmail.com)
 
 <br>
