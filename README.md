@@ -18,7 +18,7 @@
   </a>
 </div>
 
-<h3 align="center">🔒 Most updated repositories are private</h3>
+<h3 align="center">🔒 Few repositories are private</h3>
 <p align="center">
   For ongoing research and experimental purposes, many of my latest projects, including RAG systems and AI Agent applications, are kept private.
 </p>
